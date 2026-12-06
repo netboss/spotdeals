@@ -120,15 +120,14 @@ content:
       placeholder: ''
     third_party_settings: {  }
   field_venue:
-    type: tagify_select_widget
+    type: entity_reference_autocomplete
     weight: 13
     region: content
     settings:
       match_operator: CONTAINS
       match_limit: 10
+      size: 60
       placeholder: ''
-      show_entity_id: 0
-      parent_selection: 1
     third_party_settings: {  }
   langcode:
     type: language_select
